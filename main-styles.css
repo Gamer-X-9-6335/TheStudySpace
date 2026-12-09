@@ -1,6 +1,6 @@
 @font-face {
   font-family: "MyFont";
-  src: url("Roboto-Glitched.ttf") format("truetype");
+  src: url("/Roboto-Glitched.ttf") format("truetype");
   font-display: swap;
 }
 
