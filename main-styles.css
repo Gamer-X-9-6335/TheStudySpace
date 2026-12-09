@@ -1,3 +1,9 @@
+@font-face {
+  font-family: "MyFont";
+  src: url("Roboto-Glitched.ttf") format("truetype");
+  font-display: swap;
+}
+
 body {
-  font-family:"Roboto-Glitched.ttf", serif;
+  font-family: "MyFont", sans-serif;
 }
